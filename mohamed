@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجري الإلكتروني</title>
+    <style>
+        /* تنسيقات عامة */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+
+        /* رأس الصفحة */
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        /* حاوية المنتجات */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        /* كارت المنتج */
+        .product-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin: 15px;
+            width: 250px;
+            text-align: center;
+            overflow: hidden;
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .product-card h3 {
+            margin: 10px 0;
+            color: #333;
+        }
+
+        .price {
+            color: #27ae60;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+        }
+
+        .btn-add {
+            background-color: #e67e22;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-bottom: 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            width: 80%;
+        }
+
+        .btn-add:hover {
+            background-color: #d35400;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>مرحباً بك في متجري 🛒</h1>
+    </header>
+
+    <div class="container">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250x200?text=Product+1" alt="منتج">
+            <h3>ساعة ذكية</h3>
+            <p class="price">150 $</p>
+            <button class="btn-add" onclick="addToCart('ساعة ذكية')">إضافة للسلة</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250x200?text=Product+2" alt="منتج">
+            <h3>سماعات لاسلكية</h3>
+            <p class="price">80 $</p>
+            <button class="btn-add" onclick="addToCart('سماعات لاسلكية')">إضافة للسلة</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250x200?text=Product+3" alt="منتج">
+            <h3>هاتف ذكي</h3>
+            <p class="price">900 $</p>
+            <button class="btn-add" onclick="addToCart('هاتف ذكي')">إضافة للسلة</button>
+        </div>
+    </div>
+
+    <script>
+        function addToCart(productName) {
+            alert("تم إضافة " + productName + " إلى السلة بنجاح!");
+        }
+    </script>
+
+</body>
+
+</html>
